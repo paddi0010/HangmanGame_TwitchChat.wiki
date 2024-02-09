@@ -10,6 +10,14 @@ If you open the `config.json` File in the `secret_data` Folder, you can see 3 Va
 
 
 
+
+
 # Start the Script
 
-Doubleclick on the `start_bot.bat` and you can see a Terminal Window with Information about the Script
+Doubleclick on the `start_bot.bat` and you can see a Terminal Window with Information about the Script. If you become the message `Login authentication failed`, check your login infomation in the /secret_data/config.json file
+
+
+
+
+
+# 
