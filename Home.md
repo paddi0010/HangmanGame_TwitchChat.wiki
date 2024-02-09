@@ -1,0 +1,3 @@
+Welcome to the HangmanGame_TwitchChat wiki!
+
+**Here you can search for Information about the Hangman Game Script for your Twitch Chat**
