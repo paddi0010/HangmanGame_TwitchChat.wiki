@@ -1,4 +1,4 @@
-##Varibales
+# Varibales
 
 If you open the `config.json` File in the `secret_data` Folder, you can see 3 Variables:
 
