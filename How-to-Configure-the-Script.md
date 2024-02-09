@@ -6,5 +6,5 @@ If you open the `config.json` File in the Secrets_Data Folder, you can see 3 Var
 
 - username - This is the username of your bot account, you can create it on Twitch by clicking on the Registration Button.
 
-- password - This is the oauth token of your bot, you can generate it on https://twitchapps.com/tmi/ make sure you are logged in with your **Bot Account**, otherwise your Main Twitch Account will be used! You must be logged out on Twitch and logged in with your **Bot Account** otherwise Twitch will be used your Main Account
+- password - This is the oauth token of your bot, you can generate it on https://twitchapps.com/tmi/ If you want to use your Bot Account, you must be logged out on Twitch and logged in with your **Bot Account**.
 
