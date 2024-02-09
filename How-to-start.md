@@ -14,10 +14,16 @@ If you open the `config.json` File in the `secret_data` Folder, you can see 3 Va
 
 # Start the Script
 
-Doubleclick on the `start_bot.bat` and you can see a Terminal Window with Information about the Script. If you become the message `Login authentication failed`, check your login infomation in the /secret_data/config.json file
+Doubleclick on the `start_bot.bat` and you can see a Terminal Window with Information about the Script. 
+
+- If you become the Message `The error “node” is either misspelled or could not be found`
+
+- If you become the message `Login authentication failed`, check your login infomation in the /secret_data/config.json file.
 
 
 
 
 
-# 
+# Stop the Script
+
+You can easy close the Command Window and the Script stopped.
