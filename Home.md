@@ -7,7 +7,6 @@ Welcome to the HangmanGame_TwitchChat wiki!
 
 [Anpassen](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Anpassen-%5BDE%5D)
 
-[Kontakt]()
 
 ## EN
 
@@ -15,5 +14,4 @@ Welcome to the HangmanGame_TwitchChat wiki!
 
 [Customize](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Customize)
 
-[Contact]()
 
