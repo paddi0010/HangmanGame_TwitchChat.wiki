@@ -1,4 +1,4 @@
-# Commands
+# Befehle
 
 Öffne die `game.js` und du siehst dann einige Zeilen Code.
 
