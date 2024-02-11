@@ -12,6 +12,6 @@ Du kannst auch die einzelnen Commands mit einen "!" sehen, diese kannst du ände
 
 Suche nach der Funktion (grün markiert)
 
-![Screenshot 2024-02-11 164833](https://github.com/paddi0010/NumberGame_TwitchChat/assets/105525732/2320be12-67c1-43d1-ae0f-994dc108af93)
+![Screenshot 2024-02-11 173940](https://github.com/paddi0010/HangmanGame_TwitchChat/assets/105525732/ca482e7b-2b1e-48b1-b2c2-e0ab90e6471f)
 
 und du siehst, wie im Bild zu sehen, die einzelnen Nachrichten, diese kannst du ändern wie du möchtest.
