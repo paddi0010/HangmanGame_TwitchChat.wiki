@@ -5,15 +5,15 @@ Welcome to the HangmanGame_TwitchChat wiki!
 ## DE
 [Wie man anfängt](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Wie-man-anf%C3%A4ngt)
 
-[Anpassen (DE)](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Anpassen-%5BDE%5D)
+[Anpassen](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Anpassen-%5BDE%5D)
 
-[Kontakt (DE)]()
+[Kontakt]()
 
 ## EN
 
-[How to Start (EN)](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/How-to-start)
+[How to Start](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/How-to-start)
 
-[Customize (EN)](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Customize)
+[Customize](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Customize)
 
-[Contact (EN)]()
+[Contact]()
 
