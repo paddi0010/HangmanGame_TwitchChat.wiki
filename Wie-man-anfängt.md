@@ -1,6 +1,6 @@
 # Variablen
 
-Wenn Du die Datei „config.json“ im Ordner „secret_data“ öffnest, kannst du drei Variablen sehen:
+Wenn Du die Datei „config.json“ im Ordner „data“ öffnest, kannst du drei Variablen sehen:
 
 - channels – Dies ist der Kanal, mit dem Du den Bot verbinden möchtest.
 
@@ -14,11 +14,11 @@ Wenn Du die Datei „config.json“ im Ordner „secret_data“ öffnest, kannst
 
 # Das Skript starten
 
-Doppelklicke auf `start_bot.bat` und Du kannst ein Terminalfenster mit Informationen zum Skript sehen.
+Doppelklicke auf `start_game.bat` und Du kannst ein Terminalfenster mit Informationen zum Skript sehen.
 
 - Wenn Du die Meldung `Der Befehl „node“ ist entweder falsch geschrieben oder konnte nicht gefunden werden“` erhälts, überprüfe, ob Du NodeJs korrekt installiert hast.
 
-- Wenn die Meldung „Anmeldeauthentifizierung fehlgeschlagen“ angezeigt wird, überprüfe Deine Infos in der Datei /secret_data/config.json.
+- Wenn die Meldung „Anmeldeauthentifizierung fehlgeschlagen“ angezeigt wird, überprüfe Deine Infos in der Datei /data/config.json.
 
 
 
