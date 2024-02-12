@@ -7,6 +7,8 @@ Welcome to the HangmanGame_TwitchChat wiki!
 
 [Anpassen](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Anpassen)
 
+[Updaten]()
+
 
 ## EN
 
