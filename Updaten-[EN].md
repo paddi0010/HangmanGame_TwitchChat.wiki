@@ -5,7 +5,7 @@
 ![Screenshot 2024-02-12 162236](https://github.com/paddi0010/HangmanGame_TwitchChat/assets/105525732/d05418c3-c430-4a0f-bb58-cc4b3020a63c)
 
 
-- **Then close the old one and open the new `game.js`, insert this line there as shown above.**
+- **Then close the `game.js`, and insert this line in the `data/words.json` File.**
 
 # Transfer `config.json`
 
