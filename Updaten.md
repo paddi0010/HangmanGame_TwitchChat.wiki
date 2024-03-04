@@ -7,6 +7,9 @@
 
 - **Danach schließt ihr die `game.js` und öffnet den Pfad `data/words.json`, dort fügt ihr die Zeilen ein.**
 
+![image](https://github.com/paddi0010/HangmanGame_TwitchChat/assets/105525732/70257b40-39a5-4f86-aa31-517e50189f3e)
+
+
 # `config.json` übertragen
 
 - **Öffnet den Ordner vom alten Script und geht ins Verzeichnis `secret_data/config.json` dort kopiert ihr die `config.json` und fügt diese ins neue ein, das Verzeichnis ist gleich geblieben**
